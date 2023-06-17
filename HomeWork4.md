@@ -37,4 +37,6 @@ print("Generated Response:")
 print(generated_text)
 
 ```
+
+## Note that when using this code, replace 'YOUR_API_KEY' with your valid OpenAI API key. Also, make sure you have installed the necessary libraries like openai and datetime in your system.
 [Reference](https://github.com/ccc111b/py2cs/tree/master/_%E6%9B%B8/AI%E5%AF%A6%E6%88%B0/01-openai)
