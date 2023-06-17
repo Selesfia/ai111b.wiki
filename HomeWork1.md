@@ -19,3 +19,4 @@ a, b = linear_regression(x, y)
 print(a, b)
 # 1.0 2.0
 ```
+Ref: ChatGPT
