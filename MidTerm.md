@@ -46,4 +46,6 @@ Similarly, the translate_zh2en function takes a Chinese text as input, tokenizes
 
 The example usage section demonstrates how to use these translation functions to translate English to Chinese and Chinese to English.
 
+[README](https://github.com/Selesfia/MidTerm)
+
 Ref : ChatGPT, [cuicaihao(GitHub)](https://cuicaihao.com/the-annotated-transformer-english-to-chinese-translator/)
